@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+
+playwright/.auth/
+**/tealvue-profile/
+**/tealvue-auth.json
+
+test-results/
+playwright-report/
